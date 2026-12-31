@@ -1,0 +1,6 @@
+# name: Tasks
+# description: Tasks with subtasks: an icon in the bar, a card, an optional desktop widget; fully offline
+startup Tasks = "%LOCALAPPDATA%\WinRust Tasks\tasks.exe" --start
+command Tasks: open = "%LOCALAPPDATA%\WinRust Tasks\tasks.exe" --open
+command Tasks: desktop widget on/off = "%LOCALAPPDATA%\WinRust Tasks\tasks.exe" --widget
+command Tasks: quit = "%LOCALAPPDATA%\WinRust Tasks\tasks.exe" --quit
